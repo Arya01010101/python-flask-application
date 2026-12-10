@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}Dashboard | Employee Portal{% endblock %}
+{% block content %}
+<section class="page-heading">
+  <div>
+    <div class="eyebrow">OVERVIEW</div>
+    <h1 id="welcome-heading">Welcome, {{ employee.name }}!</h1>
+    <p class="muted">Here is your employee workspace at a glance.</p>
+  </div>
+  <a class="button secondary" href="{{ url_for('profile') }}">View profile</a>
+</section>
+<section class="summary-grid" aria-label="Employee summary">
+  <article class="summary-card">
+    <span class="summary-label">Employee ID</span>
+    <strong>{{ employee.employee_id }}</strong>
+  </article>
+  <article class="summary-card">
+    <span class="summary-label">Department</span>
+    <strong>{{ employee.department }}</strong>
+  </article>
+  <article class="summary-card">
+    <span class="summary-label">Designation</span>
+    <strong>{{ employee.designation }}</strong>
+  </article>
+</section>
+<section class="content-card">
+  <h2>Quick links</h2>
+  <p>View your employee information or securely sign out of the portal.</p>
+  <div class="actions">
+    <a class="button primary" href="{{ url_for('profile') }}">Open my profile</a>
+    <a class="button secondary" href="{{ url_for('logout') }}">Logout</a>
+  </div>
+</section>
+{% endblock %}
