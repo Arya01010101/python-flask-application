@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Employee Portal
 
 A small Flask application used to demonstrate automated pull-request evaluation and browser-based UI testing.
@@ -56,3 +57,7 @@ For Jenkins, set a unique `PORTAL_SECRET_KEY` in the job environment and keep th
 ## Important security note
 
 This is a teaching/demo application. It uses a single configurable demo account and does not implement production-grade user storage, password hashing, CSRF protection, account lockout, or a production web server. Do not expose it to the public internet or use real employee data.
+=======
+# python-flask-application
+Simple flask application for PULL REQUEST evaluation
+>>>>>>> 5838d1075a786a804bdbdcf4add2e128b182b3c0
