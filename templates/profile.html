@@ -1,25 +1,22 @@
-{% extends "base.html" %}
-{% block title %}My Profile | Employee Portal{% endblock %}
-{% block content %}
-<section class="page-heading">
+
+<dl>
   <div>
-    <div class="eyebrow">EMPLOYEE INFORMATION</div>
-    <h1>My Profile</h1>
-    <p class="muted">Your basic employee details.</p>
+    <dt>Employee ID</dt>
+    <dd>{{ employee.employee_id }}</dd>
   </div>
-  <a class="button secondary" href="{{ url_for('dashboard') }}">Back to dashboard</a>
-</section>
-<section class="profile-card">
-  <div class="avatar" aria-hidden="true">{{ employee.name[0] }}</div>
-  <div class="profile-details">
-    <h2>{{ employee.name }}</h2>
-    <p class="muted">{{ employee.designation }}</p>
-    <dl>
-      <div><dt>Employee ID</dt><dd>{{ employee.employee_id }}</dd></div>
-      <div><dt>Email address</dt><dd>{{ employee.email }}</dd></div>
-      <div><dt>Department</dt><dd>{{ employee.department }}</dd></div>
-      <dd>{{ employee.designation }}</dd>
-    </dl>
+
+  <div>
+    <dt>Email address</dt>
+    <dd>{{ employee.email }}</dd>
   </div>
-</section>
-{% endblock %}
+
+  <div>
+    <dt>Department</dt>
+    <dd>{{ employee.department }}</dd>
+  </div>
+
+  <div>
+    <dt>Job designation</dt>
+    <dd>{{ employee.designation }}</dd>
+  </div>
+</dl>
