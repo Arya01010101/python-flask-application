@@ -191,4 +191,4 @@ The purpose of this project is to demonstrate an automated code evaluation and p
 
 It is intended for learning and demonstrating CI/CD automation, browser-based testing, reproducible evaluations, and GitHub pull-request quality checks.
 
-Automated PR evaluation and GitHub Auto-merge verification.
+Automated PR evaluation and GitHub Auto-merge verify.
